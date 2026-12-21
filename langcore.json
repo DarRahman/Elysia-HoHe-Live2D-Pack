@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "爱莉希雅（人之律者）Live2D 角色包",
+    "zh-TW": "愛莉希雅（人之律者）Live2D 角色包",
+    "en": "Elysia (Herrscher of Human: Ego) Live2D Character Pack",
+    "ja": "エリシア（人の律者）Live2D キャラクターパック",
+    "ko": "엘리시아 (인간의 율자) Live2D 캐릭터 팩"
+  },
+  "description": "Independent non-commercial fan-made 37-layer RGBA Live2D character pack (half-body 1500x2000) for LangCore Live2D Studio (zero Cubism SDK, WebGL2).",
+  "author": "DarRahman",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "elysia-hohe",
+      "pack": "characters/elysia-hohe/pack.json"
+    }
+  ]
+}

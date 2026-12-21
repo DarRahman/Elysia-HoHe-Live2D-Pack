@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "elysia-hohe",
+  "creator": {
+    "name": "DarRahman",
+    "url": "https://github.com/DarRahman"
+  },
+  "order": 30,
+  "accent": "#E88CC5",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.16,
+      "offsetY": 16
+    },
+    "collarTop": 0.336,
+    "lashBend": true,
+    "sampling": {
+      "anisotropy": 8,
+      "mipBias": -0.2
+    },
+    "eyeGaze": {
+      "irisX": 14.0,
+      "irisUpY": 5.5,
+      "irisDownY": 9.5,
+      "pupilX": 14.0,
+      "pupilUpY": 5.5,
+      "pupilDownY": 9.5,
+      "highlightMainX": 15.0,
+      "highlightMainY": 7.5,
+      "highlightSubX": 13.0,
+      "highlightSubY": 6.8
+    },
+    "shoulderLift": 0.2
+  },
+  "extraOutfitAccessoryIds": [
+    "head_fin_R_veil",
+    "head_fin_R"
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "爱莉希雅",
+      "studioTitle": "爱莉希雅 Studio",
+      "tagline": "人之律者 · 37 件精拆半身模",
+      "featureHint": "粉晶眼眸、尖耳微差与羽毛发饰物理摆动",
+      "keywords": "爱莉希雅 elysia hohe 人之律者 粉毛 妖精 切换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "愛莉希雅",
+      "studioTitle": "愛莉希雅 Studio",
+      "tagline": "人之律者 · 37 件精拆半身模",
+      "featureHint": "粉晶眼眸、精靈耳視差與羽毛髮飾物理擺動",
+      "keywords": "愛莉希雅 elysia hohe 人之律者 粉髮 精靈 切換角色 switch character"
+    },
+    "en": {
+      "name": "Elysia (HoHE)",
+      "studioTitle": "Elysia Studio",
+      "tagline": "Herrscher of Human: Ego · 37 Parts",
+      "featureHint": "Crystal lavender irises, elf-ear yaw parallax & feather hairpin physics",
+      "keywords": "elysia hohe herrscher human ego pink elf honkai switch character"
+    },
+    "ja": {
+      "name": "エリシア",
+      "studioTitle": "エリシア Studio",
+      "tagline": "真我・人の律者 · 37パーツ",
+      "featureHint": "水晶の瞳・エルフ耳の視差と羽髪飾りの物理揺れ",
+      "keywords": "エリシア elysia hohe 人の律者 崩壊3rd ピンク キャラ切替"
+    },
+    "ko": {
+      "name": "엘리시아",
+      "studioTitle": "엘리시아 Studio",
+      "tagline": "진아·인간의 율자 · 37파츠",
+      "featureHint": "수정 보라빛 눈동자, 엘프 귀 시차 및 깃털 머리장식 물리 흔들림",
+      "keywords": "엘리시아 elysia hohe 인간의 율자 붕괴3rd 핑크 캐릭터 전환"
+    }
+  }
+}
